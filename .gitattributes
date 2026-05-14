@@ -1,0 +1,8 @@
+# Normalize text files in this repository.
+* text=auto
+
+# Shell scripts must use LF for Linux containers.
+*.sh text eol=lf
+
+# SQL init files are consumed in Linux containers; keep them LF as well.
+*.sql text eol=lf
